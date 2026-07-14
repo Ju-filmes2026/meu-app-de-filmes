@@ -3,42 +3,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Ju Filmes 2026</title>
+    <title>Meu App de Filmes</title>
     <style>
         body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
             background-color: #141414;
-            color: white;
-            font-family: Arial, sans-serif;
+            color: #ffffff;
+            margin: 0;
+            padding: 0;
+        }
+        header {
+            background-color: #e50914;
+            padding: 20px;
             text-align: center;
-            padding: 20px;
-        }
-        h1 {
-            color: #E50914;
-        }
-        .container {
-            max-width: 600px;
-            margin: 0 auto;
-            background: #222;
-            padding: 20px;
-            border-radius: 10px;
             box-shadow: 0 4px 8px rgba(0,0,0,0.5);
         }
-        .filme {
-            margin: 20px 0;
-            padding: 10px;
-            border-bottom: 1px solid #444;
+        header h1 {
+            margin: 0;
+            font-size: 1.8rem;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+        }
+        header p {
+            margin: 5px 0 0 0;
+            font-size: 0.9rem;
+            opacity: 0.8;
+        }
+        .container {
+            max-width: 1000px;
+            margin: 30px auto;
+            padding: 0 20px;
+        }
+        .filme-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+        }
+        .filme-card {
+            background-color: #1f1f1f;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
+            transition: transform 0.2s;
+        }
+        .filme-card:hover {
+            transform: scale(1.03);
+        }
+        .filme-info {
+            padding: 15px;
+        }
+        .filme-titulo {
+            font-size: 1.2rem;
+            margin: 0 0 10px 0;
+            color: #e50914;
+            font-weight: bold;
+        }
+        .filme-detalhes {
+            font-size: 0.9rem;
+            color: #b3b3b3;
+            line-height: 1.4;
+        }
+        .categoria {
+            display: inline-block;
+            background-color: #333;
+            padding: 3px 8px;
+            border-radius: 4px;
+            font-size: 0.75rem;
+            margin-top: 10px;
+            text-transform: uppercase;
         }
     </style>
 </head>
 <body>
+
+    <header>
+        <h1>Meu App de Filmes</h1>
+        <p>Os melhores clássicos do cinema escolhidos por mim!</p>
+    </header>
+
     <div class="container">
-        <h1>Ju Filmes 2026</h1>
-        <p>Bem-vindo ao meu primeiro aplicativo de filmes!</p>
-        <hr>
-        <div class="filme">
-            <h3>Pipoca e Diversão</h3>
-            <p>Espaço reservado para os meus filmes e séries favoritos.</p>
+        <div class="filme-grid">
+            
+            <div class="filme-card">
+                <div class="filme-info">
+                    <div class="filme-titulo">A Lista de Schindler</div>
+                    <div class="filme-detalhes">
+                        <strong>Ano:</strong> 1993 <br>
+                        <strong>Direção:</strong> Steven Spielberg <br><br>
+                        Uma obra-prima emocionante que narra a história real de Oskar Schindler, que salvou a vida de mais de mil judeus durante o Holocausto.
+                    </div>
+                    <span class="categoria">Drama / História</span>
+                </div>
+            </div>
+
+            <div class="filme-card">
+                <div class="filme-info">
+                    <div class="filme-titulo">Rambo 2: A Missão</div>
+                    <div class="filme-detalhes">
+                        <strong>Ano:</strong> 1985 <br>
+                        <strong>Estrela:</strong> Sylvester Stallone <br><br>
+                        John Rambo é libertado da prisão para uma missão secreta na selva do Vietnã, repleta de muita ação e combates icônicos.
+                    </div>
+                    <span class="categoria">Ação / Aventura</span>
+                </div>
+            </div>
+
+            <div class="filme-card">
+                <div class="filme-info">
+                    <div class="filme-titulo">Máquina Mortífera</div>
+                    <div class="filme-detalhes">
+                        <strong>Ano:</strong> 1987 <br>
+                        <strong>Estrelas:</strong> Mel Gibson e Danny Glover <br><br>
+                        A clássica dupla de policiais com estilos totalmente opostos que precisa se unir para combater uma quadrilha de traficantes.
+                    </div>
+                    <span class="categoria">Ação / Policial</span>
+                </div>
+            </div>
+
+            <div class="filme-card">
+                <div class="filme-info">
+                    <div class="filme-titulo">Aperte o Cinto... O Piloto Sumiu!</div>
+                    <div class="filme-detalhes">
+                        <strong>Ano:</strong> 1980 <br>
+                        <strong>Estrela:</strong> Leslie Nielsen <br><br>
+                        Uma comédia hilária e cheia de piadas rápidas sobre uma tripulação de avião que passa mal e deixa o voo nas mãos de um piloto com medo de voar.
+                    </div>
+                    <span class="categoria">Comédia</span>
+                </div>
+            </div>
+
+            <div class="filme-card">
+                <div class="filme-info">
+                    <div class="filme-titulo">Duro de Matar</div>
+                    <div class="filme-detalhes">
+                        <strong>Ano:</strong> 1988 <br>
+                        <strong>Estrela:</strong> Bruce Willis <br><br>
+                        O policial John McClane precisa salvar um grupo de reféns, incluindo sua esposa, em um arranha-céu dominado por terroristas na véspera de Natal.
+                    </div>
+                    <span class="categoria">Ação / Suspense</span>
+                </div>
+            </div>
+
         </div>
     </div>
+
 </body>
 </html>
