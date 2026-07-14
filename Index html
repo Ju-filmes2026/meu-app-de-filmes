@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ju Filmes 2026</title>
+    <style>
+        body {
+            background-color: #141414;
+            color: white;
+            font-family: Arial, sans-serif;
+            text-align: center;
+            padding: 20px;
+        }
+        h1 {
+            color: #E50914;
+        }
+        .container {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #222;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+        }
+        .filme {
+            margin: 20px 0;
+            padding: 10px;
+            border-bottom: 1px solid #444;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Ju Filmes 2026</h1>
+        <p>Bem-vindo ao meu primeiro aplicativo de filmes!</p>
+        <hr>
+        <div class="filme">
+            <h3>Pipoca e Diversão</h3>
+            <p>Espaço reservado para os meus filmes e séries favoritos.</p>
+        </div>
+    </div>
+</body>
+</html>
